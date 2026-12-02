@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name        CUP RAW
 // @namespace   Violentmonkey Scripts
-// @version     19.54
-// @description 2026-11-09 07:58
+// @version     19.56
+// @description 2026-12-01 22:30
 // @match       *://*usat.edu.pe/*
 // @icon        https://www.iconsdb.com/icons/preview/red/books-xxl.png
 // @grant       none
@@ -21,8 +21,8 @@
     return prot + '//' + (strP ? strP + '.' + cSite.d : cSite.d) + '/' + strS;
   }
   if (loc.host.endsWith(cSite['d']) && 1 == 1) {
-    let CUPvS = 19.54
-    let CUPvT = '@26-11-09 07:58'
+    let CUPvS = 19.56
+    let CUPvT = '@26-12-01 22:30'
     let CUPvSce = 18.20
     let CUPvSaa = 19.02
     let supVm = ''
@@ -512,6 +512,9 @@ line-heigh:1.2;border:none;padding:10px 20px;cursor:pointer;border-radius:5px}`,
       } else if (loc.host.startsWith('campus')) {
         // $('form#enviarData')
         locSite = 'ls_loginRecentC'
+      } else if (loc.host.startsWith('www')) {
+        // $('form#enviarData')
+        locSite = 'ls_home2026'
       } else if (dir.includes('aulavirtual/login/index.php')) {
         // $('.rememberpass')
         locSite = 'ls_moodleClose'
@@ -1642,7 +1645,7 @@ color:White;line-height:28px;display:flex;align-items:center}.al-cbtn button:hov
       }
       createAlternativeFormLogin('[name="txtUsername"]', '[name="txtPassword"]', '#lnkbtnIngresar', 'none')
     })
-    atDomReady('ls_loginRecentC', function() {
+    atDomReady('ls_home2026', function() {
       setStyle(/*css*/`
         .custom-redirect-banner-container {
           width: calc(100% - 60px);
@@ -1688,10 +1691,10 @@ color:White;line-height:28px;display:flex;align-items:center}.al-cbtn button:hov
         'css-cup-redirect-banner', true
       )
       const URL_LOGIN = "https://intranet.usat.edu.pe/campusestudiante/Alumno.aspx"
-      const wrapper = document.querySelector("#wrapper")
+      const wrapper = document.querySelector("body")
       if (wrapper) {
         const banner = document.createElement("div")
-        let seconds = 5
+        let seconds = 3
         banner.className = "custom-redirect-banner-container"
         banner.innerHTML = `
           <div class="custom-redirect-banner-inner">
