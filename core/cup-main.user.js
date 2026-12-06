@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name        CUP RAW
 // @namespace   Violentmonkey Scripts
-// @version     19.56
-// @description 2026-12-01 22:30
+// @version     19.58
+// @description 2026-12-05 22:26
 // @match       *://*usat.edu.pe/*
 // @icon        https://www.iconsdb.com/icons/preview/red/books-xxl.png
 // @grant       none
@@ -21,8 +21,8 @@
     return prot + '//' + (strP ? strP + '.' + cSite.d : cSite.d) + '/' + strS;
   }
   if (loc.host.endsWith(cSite['d']) && 1 == 1) {
-    let CUPvS = 19.56
-    let CUPvT = '@26-12-01 22:30'
+    let CUPvS = 19.58
+    let CUPvT = '@26-12-05 22:26'
     let CUPvSce = 18.20
     let CUPvSaa = 19.02
     let supVm = ''
@@ -2064,6 +2064,9 @@ estimado de cuántos estudiantes están usando y disfrutando gratamente estas ca
           ['#divModal270', '.row', 'Anuncio inglés'],
           ['#divModal278', '.row', 'Comunicado virtualidad'],
           ['#modalEncExt', null, 'Encuenta'],
+          ['#divModal280', '.row', 'Suspensión trámites de sustentación'],
+          ['#divModal282', '.row', 'Comunicado actividades académicas'],
+          ['#divModal285', '.row', 'Comunicado cursos de verano'],
           // ['#mdlActualizarClave', '.row', 'Actualización de clave']
         ]
         function delItem(item, sfind, sname) {
